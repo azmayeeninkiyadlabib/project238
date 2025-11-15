@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">project238</string>
+    <string name="checking_account">Checking Account</string>
+    <string name="_185_540">$185,540</string>
+    <string name="refer_friends">Refer Friends</string>
+    <string name="get_10">Get $10</string>
+    <string name="invite_a_friend_yo_uilover_and_nyou_both_get_15">Invite a friend yo Uilover and\nyou both get $15</string>
+    <string name="transection_history">Transection History</string>
+    <string name="deposite">Deposite</string>
+    <string name="transfer">Transfer</string>
+</resources>
